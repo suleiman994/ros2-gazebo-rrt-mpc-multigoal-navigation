@@ -1,0 +1,12 @@
+RRT + Sampling MPC Dynamic Navigation Summary
+============================================
+success: False
+goals_total: 3
+goals_reached: 2
+replan_count: 3
+executed_path_length_m: 8.686
+minimum_lidar_range_m: 0.120
+cmd_smoothness: 4.065600
+avg_replan_time_ms: 18.633
+model_obstacles_detected_final: 0
+samples: 1593
