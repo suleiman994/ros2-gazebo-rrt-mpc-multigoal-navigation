@@ -1,4 +1,4 @@
-# ROS2 Gazebo RRT + MPC  Navigation
+# ROS2 Gazebo RRT + MPC Multi-Goal Navigation
 
 <p align="center">
   <img src="results/rrt_mpc_dynamic_run_01_animation.gif" width="700">
@@ -9,7 +9,7 @@ This project implements a complete mobile robot navigation pipeline in ROS2 Humb
 * **RRT** as a global planner
 * **Sampling MPC** as a local predictive controller
 * **Multi-goal navigation**
-* **Dynamic obstacle handling**
+* **Gazebo obstacle handling**
 * **Online replanning**
 * **TurtleBot3 in Gazebo**
 * **Metrics, plots, CSV logs, and GIF animation**
@@ -407,7 +407,7 @@ This makes replanning happen mainly when a goal changes or a path becomes blocke
 
 ## Dynamic Obstacles
 
-Dynamic obstacles can be inserted manually in Gazebo.
+Gazebo obstacles can be inserted manually in Gazebo.
 
 Use:
 
@@ -432,7 +432,7 @@ The node reads Gazebo models from:
 /gazebo/model_states
 ```
 
-and treats detected obstacle models as dynamic obstacles.
+and treats detected obstacle models as Gazebo obstacles.
 
 ---
 
@@ -460,7 +460,7 @@ use_scan_obstacles_in_mpc = False
 
 ### 3. Dynamic Obstacles
 
-Dynamic obstacles require prediction.
+Gazebo obstacles require prediction.
 
 The MPC uses obstacle positions and velocities from Gazebo model states when available.
 
